@@ -2,7 +2,7 @@
   <img src="Instagram/4-Instagram.jpeg" alt="Acorn Associated — Instagram" width="420" />
 </p>
 
-<h1 align="center">Acorn Social Media</h1>
+<h1 align="center">Acorn Design</h1>
 
 <p align="center">
   <strong>Official brand artwork for Acorn Associated</strong><br />
@@ -92,7 +92,7 @@ Masters live in the repository root at **1024 × 1024** JPEG and should be treat
 ## Repository layout
 
 ```text
-Acorn-Social-Media/
+Acorn-Design/
 ├── 1-Facebook.jpeg          # master, 1024×1024
 ├── 2-X.jpeg
 ├── 3-Youtube.jpeg

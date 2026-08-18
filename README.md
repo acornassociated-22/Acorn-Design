@@ -41,20 +41,28 @@ Artwork is a glass-card treatment of the Acorn mark, shot on a dark desk with th
 
 ## Preview
 
-<p align="center">
-  <img src="Instagram/1-Facebook.jpeg" alt="Facebook" width="180" />
-  <img src="Instagram/2-X.jpeg" alt="X" width="180" />
-  <img src="Instagram/4-Instagram.jpeg" alt="Instagram" width="180" />
-  <img src="Instagram/3-Youtube.jpeg" alt="YouTube" width="180" />
-  <img src="Instagram/5-Telegram.jpeg" alt="Telegram" width="180" />
-</p>
-<p align="center">
-  <img src="Instagram/10-LinkedIn.jpeg" alt="LinkedIn" width="180" />
-  <img src="Instagram/7-Github.jpeg" alt="GitHub" width="180" />
-  <img src="Instagram/8-Medium.jpeg" alt="Medium" width="180" />
-  <img src="Instagram/9-Reddit.jpeg" alt="Reddit" width="180" />
-  <img src="Instagram/6-Pinterest.jpeg" alt="Pinterest" width="180" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="Instagram/1-Facebook.jpeg" alt="Facebook" width="240" /></td>
+    <td align="center"><img src="Instagram/2-X.jpeg" alt="X" width="240" /></td>
+    <td align="center"><img src="Instagram/3-Youtube.jpeg" alt="YouTube" width="240" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Instagram/4-Instagram.jpeg" alt="Instagram" width="240" /></td>
+    <td align="center"><img src="Instagram/5-Telegram.jpeg" alt="Telegram" width="240" /></td>
+    <td align="center"><img src="Instagram/6-Pinterest.jpeg" alt="Pinterest" width="240" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Instagram/7-Github.jpeg" alt="GitHub" width="240" /></td>
+    <td align="center"><img src="Instagram/8-Medium.jpeg" alt="Medium" width="240" /></td>
+    <td align="center"><img src="Instagram/9-Reddit.jpeg" alt="Reddit" width="240" /></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="Instagram/10-LinkedIn.jpeg" alt="LinkedIn" width="240" /></td>
+    <td></td>
+  </tr>
+</table>
 
 ---
 
